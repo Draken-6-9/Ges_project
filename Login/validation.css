@@ -1,0 +1,173 @@
+* {
+    /* width: 100%; */
+    margin: 0;
+    padding: 0;
+    /* height: 100%; */
+    /* background: linear-gradient(to right,#1DB372,#10623E); */
+    box-sizing: border-box;
+
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, #1DB372, #10623E);
+    font-family: 'poppins', sans-serif;
+}
+
+.login_container {
+    width: 80%;
+    height: 70%;
+    background-color: white;
+    border-radius: 50px;
+    display: flex;
+}
+
+.logo {
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to left, #1DB372, #10623E);
+    border-bottom-left-radius: 50px;
+    border-top-left-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.log_textpart {
+    width: 50%;
+    height: 100%;
+    display: inline-block;
+}
+
+.great {
+    margin-top: 20px;
+}
+
+.greattext {
+    color: #1DB372;
+    margin-left: 30px;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.greattex {
+    display: inline-block;
+}
+
+.greattext2 {
+    display: inline-block;
+}
+
+.greattext2 {
+    color: #1DB372;
+    font-size: 30px;
+    margin-top: 5px;
+    margin-left: 30px;
+}
+
+.seconnecter {
+    color: #1DB372;
+    font-size: 30px;
+    margin-top: 50px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.textzone {
+    margin-left: 30px;
+    display: grid;
+    margin-top: 70px;
+
+}
+
+.textemail {
+    margin-top: -25px;
+    color: #C8C8C8;
+
+}
+
+.textemail ::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 70px;
+    background: black;
+}
+
+.traitemail {
+    width: 90%;
+    height: 2px;
+    background-color: #C8C8C8;
+    margin-top: 15px;
+
+}
+.textpassword{
+    color: #C8C8C8;
+    margin-top: 30px;
+}
+.fa-solid{
+    color: black;
+    margin-left: 250px;
+}
+.colorforgot {
+    border-bottom: 2px #C8C8C8;
+    margin-top: 35px;
+    color: black;
+}
+
+.traitpassword {
+    width: 90%;
+    height: 2px;
+    background-color: #C8C8C8;
+    margin-top: 25px;
+}
+
+.textpassword ::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 70px;
+    background: black;
+}
+
+.passwordforgot {
+    color: #1DB372;
+    margin-left: 300px;
+    margin-top: 40px;
+}
+.passwordforgot :hover{
+    color: #10623E;
+}
+.seconnectercontainer {
+    width: 90%;
+    height: 30px;
+    background-color: #1DB372;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+.connect_forgot {
+    margin-left: 80px;
+    margin-top: 30px;
+}
+
+
+
+.connecter {
+    color: white;
+}
